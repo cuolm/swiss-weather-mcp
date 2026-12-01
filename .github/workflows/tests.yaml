@@ -23,7 +23,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Install uv and Set up Python
-        uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78  # v7.6.0
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
         with:
           python-version: ${{ matrix.python-version }}
           enable-cache: true
@@ -40,7 +40,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Install uv and Set up Python
-        uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78  # v7.6.0
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
         with:
           python-version: "3.11"  # the lowest supported version
           enable-cache: true
@@ -59,7 +59,7 @@ jobs:
         with:
           fetch-depth: 0  # hatch-vcs reads the version from the git tags
       - name: Install uv and Set up Python
-        uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78  # v7.6.0
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
         with:
           python-version: "3.11"  # the lowest supported version
           enable-cache: true
